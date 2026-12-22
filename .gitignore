@@ -1,0 +1,9 @@
+target/
+*.jar
+*.class
+node_modules/
+dist/
+.vite/
+.idea/
+.vscode/
+.DS_Store
